@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <!--
+    Student Name  : Ciloow Maxamed
+    Subject       : Web Design - HTML & CSS
+    Assignment    : Business Website Project
+    Date          : June 2026
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ciloow General Trading</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===========================
+       CSS Reset & Base Styles
+       Student: Ciloow Maxamed
+    =========================== */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f4f6f9;
+      color: #333333;
+      line-height: 1.6;
+    }
+
+    /* ===========================
+       Navigation Bar
+    =========================== */
+
+    nav {
+      background-color: #1a3c5e;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    .nav-logo {
+      color: #ffffff;
+      font-size: 20px;
+      font-weight: 600;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-logo span {
+      color: #f0a500;
+    }
+
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      gap: 28px;
+    }
+
+    .nav-menu a {
+      color: #ccd9e8;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 400;
+      transition: color 0.3s;
+    }
+
+    .nav-menu a:hover {
+      color: #f0a500;
+    }
+
+    /* ===========================
+       Hero / Header Section
+    =========================== */
+
+    .hero {
+      background: linear-gradient(135deg, #1a3c5e 0%, #2a6496 100%);
+      color: white;
+      text-align: center;
+      padding: 80px 20px 90px;
+    }
+
+    /* Company Logo Image - centered */
+    .hero-image-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+
+    .hero-image {
+      width: 190px;
+      height: 190px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #f0a500;
+      background-color: #e8f0fe;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 56px;
+      overflow: hidden;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 span {
+      color: #f0a500;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: #b8d0e8;
+      max-width: 540px;
+      margin: 0 auto 30px;
+      font-weight: 300;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background-color: #f0a500;
+      color: #1a3c5e;
+      padding: 8px 24px;
+      border-radius: 25px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* ===========================
+       About Section
+    =========================== */
+
+    .about {
+      max-width: 860px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      font-size: 26px;
+      font-weight: 600;
+      color: #1a3c5e;
+      margin-bottom: 12px;
+      border-left: 4px solid #f0a500;
+      padding-left: 14px;
+    }
+
+    .about p {
+      font-size: 15px;
+      color: #555555;
+      line-height: 1.85;
+      font-weight: 300;
+    }
+
+    /* ===========================
+       Stats Row
+    =========================== */
+
+    .stats {
+      background-color: #1a3c5e;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .stat-item {
+      text-align: center;
+      color: white;
+    }
+
+    .stat-number {
+      font-size: 36px;
+      font-weight: 700;
+      color: #f0a500;
+    }
+
+    .stat-label {
+      font-size: 13px;
+      color: #b8d0e8;
+      margin-top: 4px;
+      font-weight: 300;
+    }
+
+    /* ===========================
+       Services Section
+    =========================== */
+
+    .services {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .service-card {
+      background-color: #ffffff;
+      border-radius: 10px;
+      padding: 28px 22px;
+      text-align: center;
+      border: 1px solid #dde4ef;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(26,60,94,0.12);
+    }
+
+    .service-icon {
+      font-size: 38px;
+      margin-bottom: 14px;
+    }
+
+    .service-card h3 {
+      font-size: 17px;
+      font-weight: 600;
+      color: #1a3c5e;
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      font-size: 13px;
+      color: #777777;
+      line-height: 1.7;
+      font-weight: 300;
+    }
+
+    /* ===========================
+       Contact Section
+    =========================== */
+
+    .contact {
+      background-color: #eef2f8;
+      padding: 60px 20px;
+    }
+
+    .contact-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .contact-inner .section-title {
+      border: none;
+      padding-left: 0;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    .contact-inner > p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 36px;
+      font-weight: 300;
+    }
+
+    .contact-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-card {
+      background: white;
+      border-radius: 10px;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border: 1px solid #dde4ef;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.04);
+    }
+
+    .contact-card-icon {
+      font-size: 26px;
+      min-width: 40px;
+      text-align: center;
+    }
+
+    .contact-card-text {
+      text-align: left;
+    }
+
+    .contact-card-label {
+      font-size: 11px;
+      color: #999;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    .contact-card-value {
+      font-size: 15px;
+      color: #1a3c5e;
+      font-weight: 500;
+    }
+
+    /* ===========================
+       Footer
+    =========================== */
+
+    footer {
+      background-color: #111e2d;
+      color: #8aa0b8;
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 13px;
+    }
+
+    footer span {
+      color: #f0a500;
+    }
+
+    /* ===========================
+       Responsive - Mobile
+    =========================== */
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 12px;
+        padding: 14px 20px;
+      }
+      .nav-menu { gap: 16px; }
+      .hero h1 { font-size: 26px; }
+      .stats { gap: 30px; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- ======= NAVIGATION ======= -->
+  <nav>
+    <a class="nav-logo" href="#">Ciloow <span>Trading</span></a>
+    <ul class="nav-menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ======= HERO SECTION ======= -->
+  <section class="hero">
+
+    <!-- Company Image - Center -->
+    <div class="hero-image-container">
+      <div class="hero-image">
+          <img src="image/ciilow.png" >
+      </div>
+    </div>
+
+    <h1>Ciloow General <span>Trading.com</span></h1>
+    <p>
+      Ciloow General Trading.com waa shirkad kuu haysa adeegyo tayo sare leh,
+      kalsooni buuxda, iyo shaqo hufan.
+    </p>
+    <div class="hero-badge">24 Hours Service &middot; Est. 2026</div>
+  </section>
+
+  <!-- ======= ABOUT SECTION ======= -->
+  <section class="about" id="about">
+    <h2 class="section-title">Naga Warran</h2>
+    <p>
+      Ciloow General Trading.com waa shirkad kuu haysa adeegyo tayo sare leh,
+      kalsooni buuxda, iyo shaqo hufan. Waxaan ku dadaalnaa inaan macaamiisheena
+      siino adeeg degdeg ah iyo alaabo tayo leh oo lagu kalsoonaan karo.
+      Shirkaddeenu waxay u taagan tahay sharaf, xirfad, iyo adeeg heer sare ah.
+    </p>
+  </section>
+
+  <!-- ======= STATS ROW ======= -->
+  <div class="stats">
+    <div class="stat-item">
+      <div class="stat-number">24H</div>
+      <div class="stat-label">Adeeg Joogto ah</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">100%</div>
+      <div class="stat-label">Kalsooni</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">5&#9733;</div>
+      <div class="stat-label">Tayo Sare</div>
+    </div>
+  </div>
+
+  <!-- ======= SERVICES SECTION ======= -->
+  <section class="services" id="services">
+    <h2 class="section-title">Adeegyadeena</h2>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">📦</div>
+        <h3>Alaabo Tayo Leh</h3>
+        <p>Dhammaan alaabada aan bixino waxay ka timid ilaha la aaminsan yahay oo tayo sare leh.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">⚡</div>
+        <h3>Adeeg Degdeg ah</h3>
+        <p>Waxaan hubinaa in dalbadashaada la fuliso si degdeg ah iyo wakhtiga saxda ah.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🤝</div>
+        <h3>Kalsooni Buuxda</h3>
+        <p>Macaamiisheena waxay nagu kalsoon yihiin. Sharafteena ayaa muhiimka ah.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======= CONTACT SECTION ======= -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <h2 class="section-title">Nala Xiriir</h2>
+      <p>Haddaad qabto su'aalo ama dalbasho — waan diyaar nahay 24 saacadood</p>
+
+      <div class="contact-cards">
+
+        <div class="contact-card">
+          <div class="contact-card-icon">📞</div>
+          <div class="contact-card-text">
+            <div class="contact-card-label">Telefoon</div>
+            <div class="contact-card-value">+252 612 482 006</div>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">🌐</div>
+          <div class="contact-card-text">
+            <div class="contact-card-label">Website</div>
+            <div class="contact-card-value">Ciloow General Trading.com</div>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">🕐</div>
+          <div class="contact-card-text">
+            <div class="contact-card-label">Wakhtiga Shaqada</div>
+            <div class="contact-card-value">24 Saacadood · 7 Maalmood</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer>
+    <p>&#169; 2026 <span>Ciloow General Trading.com</span> — Dhammaan Xuquuqaha Way Dhowrsanyihiin</p>
+  </footer>
+
+</body>
+</html>
